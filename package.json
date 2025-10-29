@@ -1,0 +1,9 @@
+{
+  "name": "test-repo-workflow-1761774891507",
+  "version": "1.0.0",
+  "description": "Test repository",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
